@@ -1,0 +1,14 @@
+{
+  "benchmark": "OOLONG-synth, agnews, 131072-token window",
+  "source": "Stage 3 (this project, gpt-5-mini, 5 runs) + Prime Agent blog OOLONG (yahoo, 128k)",
+  "rows": [
+    {"system": "gpt-5-mini  stuff      (Stage 3, 5 runs)", "mean_score": 0.231, "note": "same window (agnews)"},
+    {"system": "gpt-5-mini  rlm        (Stage 3, 5 runs)", "mean_score": 0.513, "note": "same window (agnews); was 0.521 before 2 hidden rlm timeouts were scored 0"},
+    {"system": "gpt-5-mini  rlm-index  (Stage 3, 5 runs)", "mean_score": 0.736, "note": "same window (agnews)"},
+    {"system": "Prime Agent  -  GPT-5.6 Sol", "mean_score": 0.940, "note": "NOT comparable: yahoo subset, not agnews"},
+    {"system": "Codex        -  GPT-5.6 Sol", "mean_score": 0.500, "note": "NOT comparable: yahoo subset"},
+    {"system": "Claude Code  -  Opus 5",      "mean_score": 0.900, "note": "NOT comparable: yahoo subset"},
+    {"system": "Claude Code  -  Opus 5 (2)",  "mean_score": 0.920, "note": "NOT comparable: yahoo subset"}
+  ],
+  "note": "Our window is the agnews subset; the Prime Agent numbers are the yahoo subset and are shown for context only, not as a comparison. gpt-5-mini rows are this project's Stage 3 result on the identical window."
+}

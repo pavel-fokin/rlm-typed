@@ -1,0 +1,24 @@
+# Build
+/target
+
+# Secrets
+.env
+
+# Python env
+/.venv
+
+# Third-party (cloned OOLONG repo — has its own history)
+/oolong
+
+# Regenerable corpus/index (rebuild via oolong_to_corpus.py / `rlm index`)
+/data
+index.json
+/results.csv
+
+# Raw per-question transcripts — bulky (~165M), regenerable at API cost.
+# Kept on disk, out of version control. stage3/runs_v2/ is deliberately
+# tracked: notes/numeric-check.md cites specific files in it.
+runs/
+
+# Run / build logs (scores are in the committed CSVs; accuracy in the .txt files)
+*.log

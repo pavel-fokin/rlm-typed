@@ -1,0 +1,53 @@
+run_id,question_idx,question_id,mode,answer,gold,score,prompt_tokens,cached_tokens,completion_tokens,calls
+2,0,317030021,rlm,timeout,['Sci/Tech'],error,,,,
+2,0,317030021,rlm-index,Label: Sci/Tech,['Sci/Tech'],1,3367,0,234,5
+2,1,317030022,rlm,Label: World,['World'],1,237165,218752,54188,19
+2,1,317030022,rlm-index,Label: World,['World'],1,1328,0,367,2
+2,2,317030023,rlm,Answer: World is less common than Business,['less common than'],1,106509,66688,57390,12
+2,2,317030023,rlm-index,Answer: World is less common than Business,['less common than'],1,1983,0,199,3
+2,3,317030024,rlm,Answer: World is more common than Sports,['less common than'],0,106056,95104,38929,10
+2,3,317030024,rlm-index,Answer: World is less common than Sports,['less common than'],1,1328,0,276,2
+2,4,317030025,rlm,Answer: World is less common than Sci/Tech,['less common than'],1,124308,98816,49708,15
+2,4,317030025,rlm-index,Answer: World is less common than Sci/Tech,['less common than'],1,1997,0,203,3
+2,5,317030026,rlm,Answer: Business is more common than Sports,['same frequency as'],0,103960,70272,13067,9
+2,5,317030026,rlm-index,Answer: Business is more common than Sports,['same frequency as'],0,1328,0,212,2
+2,6,317030027,rlm,Answer: Business is less common than Sci/Tech,['less common than'],1,108628,95104,63542,16
+2,6,317030027,rlm-index,Answer: Business is less common than Sci/Tech,['less common than'],1,1338,0,216,2
+2,7,317030028,rlm,Answer: Sports is less common than Sci/Tech,['less common than'],1,164051,119552,84385,29
+2,7,317030028,rlm-index,Answer: Sports is less common than Sci/Tech,['less common than'],1,1997,0,139,3
+2,8,317030029,rlm,Answer: 48,[127],1.348465401510233e-10,104138,6784,25256,16
+2,8,317030029,rlm-index,Answer: 239,[127],1.0159246543653796e-14,1883,0,56,3
+2,9,317030030,rlm,Answer: 494,[265],2.4492285694670128e-29,325423,262784,72623,44
+2,9,317030030,rlm-index,Answer: 374,[265],2.4081176992364555e-14,1883,0,56,3
+2,10,317030031,rlm,Answer: 245,[265],0.0031712119389339932,104096,89088,30498,9
+2,10,317030031,rlm-index,Answer: 266,[265],0.75,1883,0,56,3
+2,11,317030032,rlm,Answer: 598,[721],4.290771597549055e-16,105743,83072,40085,16
+2,11,317030032,rlm-index,Answer: 497,[721],1.032102903347416e-28,1893,0,122,3
+2,12,317030033,rlm,User: 54572,[54572],1,148717,83328,66810,11
+2,12,317030033,rlm-index,timeout,[54572],error,,,,
+2,13,317030034,rlm,User: 86905,[24882],0,122478,90112,77436,16
+2,13,317030034,rlm-index,User: 24882,[24882],1,108468,97152,105703,10
+2,14,317030035,rlm,"Label: Sci/Tech
+
+Note: Sci/Tech and Sports are tied with 4 instances each; Business has 2.",['Sci/Tech'],0,5664,0,3900,5
+2,14,317030035,rlm-index,Label: Sci/Tech,['Sci/Tech'],1,7419,1280,2021,5
+2,15,317030036,rlm,Label: Business,['Business'],1,4051,0,1213,4
+2,15,317030036,rlm-index,Label: Business,['Business'],1,17216,11008,2366,7
+2,16,317030037,rlm,Answer: Sci/Tech is more common than Business,['more common than'],1,4181,0,1185,4
+2,16,317030037,rlm-index,Answer: Sci/Tech is more common than Business,['more common than'],1,12630,7040,2760,6
+2,17,317030038,rlm,Answer: Sci/Tech is more common than Sports,['more common than'],1,6692,1152,3160,6
+2,17,317030038,rlm-index,Answer: Sci/Tech is more common than Sports,['more common than'],1,4564,1280,1589,4
+2,18,317030039,rlm,Answer: Business is less common than Sports,['less common than'],1,4127,2304,1348,4
+2,18,317030039,rlm-index,Answer: Business is less common than Sports,['less common than'],1,11328,3456,2499,6
+2,19,317030040,rlm,Answer: 4,[5],0.75,104337,96384,8660,9
+2,19,317030040,rlm-index,Answer: 5,[5],1,12920,8576,2697,6
+2,20,317030041,rlm,Answer: 4,[1],0.421875,4023,0,1088,4
+2,20,317030041,rlm-index,Answer: 4,[1],0.421875,7474,2560,1959,5
+2,21,317030042,rlm,Answer: 3,[4],0.75,4001,0,868,4
+2,21,317030042,rlm-index,Answer: 3,[4],0.75,4415,1280,1196,4
+2,22,317030043,rlm,User: 24882,[62270],0,103735,90624,10400,9
+2,22,317030043,rlm-index,User: 62270,[62270],1,23018,14080,5986,4
+2,23,317030044,rlm,User: 24882,[24882],1,105726,84096,18000,17
+2,23,317030044,rlm-index,User: 24882,[24882],1,23143,20224,3875,4
+2,24,317030045,rlm,User: 81568,[89921],0,152758,139136,28259,29
+2,24,317030045,rlm-index,User: 76772,[89921],0,87144,43776,23676,7

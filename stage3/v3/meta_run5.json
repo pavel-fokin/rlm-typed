@@ -1,0 +1,36 @@
+{
+  "run_id": 5,
+  "prompt_version": "runb-1",
+  "prompt_fp": "e644b3dee2dd2b6a",
+  "prompt_fp_asks": [
+    "e644b3dee2dd2b6a"
+  ],
+  "ask_model": "gpt-5-mini",
+  "ask_reasoning": "",
+  "ask_reasoning_sent": {
+    "stuff": null
+  },
+  "index_model": "gpt-5-mini",
+  "index_reasoning": "minimal",
+  "index_sent_reasoning": "minimal",
+  "index_cost": {
+    "cached_tokens": 54784,
+    "calls": 69,
+    "completion_tokens": 7048,
+    "model": "gpt-5-mini",
+    "prompt_fp": "e644b3dee2dd2b6a",
+    "prompt_tokens": 100335,
+    "prompt_version": "runb-1",
+    "reasoning": "minimal"
+  },
+  "classifier_accuracy": {
+    "correct": 1112,
+    "total": 1378,
+    "frac": 0.806966618287373
+  },
+  "window": {
+    "dataset": "agnews",
+    "context_len": "131072",
+    "num_questions": 25
+  }
+}

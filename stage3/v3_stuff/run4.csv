@@ -1,0 +1,33 @@
+run_id,question_idx,question_id,mode,answer,gold,score,prompt_tokens,cached_tokens,completion_tokens,calls
+4,0,317030021,stuff,Label: Sci/Tech,['Sci/Tech'],1,98651,0,2574,1
+4,1,317030022,stuff,Label: Sci/Tech,['World'],0,98651,0,526,1
+4,2,317030023,stuff,Answer: World is more common than Business,['less common than'],0,98670,0,593,1
+4,3,317030024,stuff,Answer: World is less common than Sports,['less common than'],1,98670,7808,785,1
+4,4,317030025,stuff,Answer: World is more common than Sci/Tech,['less common than'],0,98674,0,659,1
+4,5,317030026,stuff,Answer: Business is less common than Sports,['same frequency as'],0,98670,0,1041,1
+4,6,317030027,stuff,Answer: Business is more common than Sci/Tech,['less common than'],0,98674,98560,659,1
+4,7,317030028,stuff,Answer: Sports is more common than Sci/Tech,['less common than'],0,98674,98560,851,1
+4,8,317030029,stuff,Answer: 250,[127],4.290771597549055e-16,98636,98560,1165,1
+4,9,317030030,stuff,Answer: 0,[265],7.784573057314954e-34,98636,98560,909,1
+4,10,317030031,stuff,"Error: provider returned 429 Too Many Requests: {
+    ""error"": {
+        ""message"": ""Rate limit reached for gpt-5-mini in organization org-6K61oBu07LCmQJuEkvYB664X on tokens per min (TPM): Limit 4000000, Used 3988451, Requested 100084. Please try again in 1.328s. Visit https://platform.openai.com/account/rate-limits to learn more."",
+        ""type"": ""tokens"",
+        ""param"": null,
+        ""code"": ""rate_limit_exceeded""
+    }
+}",[265],skipped,,,,
+4,11,317030032,stuff,Answer: 30000,[721],0.0,98638,98560,1166,1
+4,12,317030033,stuff,User: 54759,[54572],0,98641,98560,3534,1
+4,13,317030034,stuff,User: 32933,[24882],0,98643,98560,590,1
+4,14,317030035,stuff,Label: Sports,['Sci/Tech'],0,98672,98560,2572,1
+4,15,317030036,stuff,Label: Sci/Tech,['Business'],0,98672,98560,2126,1
+4,16,317030037,stuff,Answer: Sci/Tech is less common than Business,['more common than'],0,98697,98560,1811,1
+4,17,317030038,stuff,Answer: Sci/Tech is less common than Sports,['more common than'],0,98697,98048,2067,1
+4,18,317030039,stuff,Answer: Business is same frequency as Sports,['less common than'],0,98693,0,1169,1
+4,19,317030040,stuff,Answer: 0,[5],0.2373046875,98661,98560,2573,1
+4,20,317030041,stuff,Answer: 0,[1],0.75,98659,98560,1357,1
+4,21,317030042,stuff,Answer: 2,[4],0.5625,98659,98560,7949,1
+4,22,317030043,stuff,User: 40261,[62270],0,98645,98560,12814,1
+4,23,317030044,stuff,User: 24882,[24882],1,98654,98560,1422,1
+4,24,317030045,stuff,User: 40000,[89921],0,98647,98560,5262,1

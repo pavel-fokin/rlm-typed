@@ -1,0 +1,447 @@
+run_id,question_idx,question_id,mode,answer,gold,score,prompt_tokens,cached_tokens,completion_tokens,calls
+5,0,317030021,stuff,Label: Sci/Tech,['Sci/Tech'],1,98651,0,526,1
+5,0,317030021,rlm,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['Sci/Tech'],error,,,,
+5,0,317030021,rlm-index,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['Sci/Tech'],error,,,,
+5,1,317030022,stuff,Label: Sci/Tech,['World'],0,98651,0,590,1
+5,1,317030022,rlm,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['World'],error,,,,
+5,1,317030022,rlm-index,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['World'],error,,,,
+5,2,317030023,stuff,Answer: World is same frequency as Business,['less common than'],0,98670,44160,913,1
+5,2,317030023,rlm,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['less common than'],error,,,,
+5,2,317030023,rlm-index,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['less common than'],error,,,,
+5,3,317030024,stuff,Answer: World is more common than Sports,['less common than'],0,98670,0,849,1
+5,3,317030024,rlm,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['less common than'],error,,,,
+5,3,317030024,rlm-index,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['less common than'],error,,,,
+5,4,317030025,stuff,Answer: World is more common than Sci/Tech,['less common than'],0,98674,32000,851,1
+5,4,317030025,rlm,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['less common than'],error,,,,
+5,4,317030025,rlm-index,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['less common than'],error,,,,
+5,5,317030026,stuff,Answer: Business is less common than Sports,['same frequency as'],0,98670,19968,465,1
+5,5,317030026,rlm,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['same frequency as'],error,,,,
+5,5,317030026,rlm-index,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['same frequency as'],error,,,,
+5,6,317030027,stuff,Answer: Business is more common than Sci/Tech,['less common than'],0,98674,98560,723,1
+5,6,317030027,rlm,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['less common than'],error,,,,
+5,6,317030027,rlm-index,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['less common than'],error,,,,
+5,7,317030028,stuff,Answer: Sports is less common than Sci/Tech,['less common than'],1,98674,98560,787,1
+5,7,317030028,rlm,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['less common than'],error,,,,
+5,7,317030028,rlm-index,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['less common than'],error,,,,
+5,8,317030029,stuff,Answer: 13,[127],5.71457618080526e-15,98636,98560,12814,1
+5,8,317030029,rlm,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",[127],error,,,,
+5,8,317030029,rlm-index,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",[127],error,,,,
+5,9,317030030,stuff,Answer: 0,[265],7.784573057314954e-34,98636,98560,461,1
+5,9,317030030,rlm,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",[265],error,,,,
+5,9,317030030,rlm-index,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",[265],error,,,,
+5,10,317030031,stuff,"Error: provider returned 429 Too Many Requests: {
+    ""error"": {
+        ""message"": ""Rate limit reached for gpt-5-mini in organization org-6K61oBu07LCmQJuEkvYB664X on tokens per min (TPM): Limit 4000000, Used 3947998, Requested 100084. Please try again in 721ms. Visit https://platform.openai.com/account/rate-limits to learn more."",
+        ""type"": ""tokens"",
+        ""param"": null,
+        ""code"": ""rate_limit_exceeded""
+    }
+}",[265],skipped,,,,
+5,10,317030031,rlm,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",[265],error,,,,
+5,10,317030031,rlm-index,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",[265],error,,,,
+5,11,317030032,stuff,"Error: provider returned 429 Too Many Requests: {
+    ""error"": {
+        ""message"": ""Rate limit reached for gpt-5-mini in organization org-6K61oBu07LCmQJuEkvYB664X on tokens per min (TPM): Limit 4000000, Used 3992678, Requested 100084. Please try again in 1.391s. Visit https://platform.openai.com/account/rate-limits to learn more."",
+        ""type"": ""tokens"",
+        ""param"": null,
+        ""code"": ""rate_limit_exceeded""
+    }
+}",[721],skipped,,,,
+5,11,317030032,rlm,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",[721],error,,,,
+5,11,317030032,rlm-index,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",[721],error,,,,
+5,12,317030033,stuff,"Error: provider returned 429 Too Many Requests: {
+    ""error"": {
+        ""message"": ""Rate limit reached for gpt-5-mini in organization org-6K61oBu07LCmQJuEkvYB664X on tokens per min (TPM): Limit 4000000, Used 3971394, Requested 100083. Please try again in 1.072s. Visit https://platform.openai.com/account/rate-limits to learn more."",
+        ""type"": ""tokens"",
+        ""param"": null,
+        ""code"": ""rate_limit_exceeded""
+    }
+}",[54572],skipped,,,,
+5,12,317030033,rlm,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",[54572],error,,,,
+5,12,317030033,rlm-index,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",[54572],error,,,,
+5,13,317030034,stuff,User: 24882,[24882],1,98643,98560,1166,1
+5,13,317030034,rlm,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",[24882],error,,,,
+5,13,317030034,rlm-index,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",[24882],error,,,,
+5,14,317030035,stuff,Label: Sports,['Sci/Tech'],0,98672,98560,1484,1
+5,14,317030035,rlm,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['Sci/Tech'],error,,,,
+5,14,317030035,rlm-index,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['Sci/Tech'],error,,,,
+5,15,317030036,stuff,Label: Sci/Tech,['Business'],0,98672,0,1870,1
+5,15,317030036,rlm,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['Business'],error,,,,
+5,15,317030036,rlm-index,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['Business'],error,,,,
+5,16,317030037,stuff,Answer: Sci/Tech is same frequency as Business,['more common than'],0,98697,98560,1491,1
+5,16,317030037,rlm,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['more common than'],error,,,,
+5,16,317030037,rlm-index,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['more common than'],error,,,,
+5,17,317030038,stuff,Answer: Sci/Tech is less common than Sports,['more common than'],0,98697,98560,1043,1
+5,17,317030038,rlm,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['more common than'],error,,,,
+5,17,317030038,rlm-index,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['more common than'],error,,,,
+5,18,317030039,stuff,Answer: Business is same frequency as Sports,['less common than'],0,98693,98560,1681,1
+5,18,317030039,rlm,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['less common than'],error,,,,
+5,18,317030039,rlm-index,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",['less common than'],error,,,,
+5,19,317030040,stuff,Answer: 0,[5],0.2373046875,98661,98560,1549,1
+5,19,317030040,rlm,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",[5],error,,,,
+5,19,317030040,rlm-index,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",[5],error,,,,
+5,20,317030041,stuff,Answer: 1,[1],1,98659,98560,1293,1
+5,20,317030041,rlm,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",[1],error,,,,
+5,20,317030041,rlm-index,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",[1],error,,,,
+5,21,317030042,stuff,Answer: 1,[4],0.421875,98659,98560,1805,1
+5,21,317030042,rlm,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",[4],error,,,,
+5,21,317030042,rlm-index,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",[4],error,,,,
+5,22,317030043,stuff,User: 13927,[62270],0,98645,98560,21326,1
+5,22,317030043,rlm,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",[62270],error,,,,
+5,22,317030043,rlm-index,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",[62270],error,,,,
+5,23,317030044,stuff,User: 24882,[24882],1,98654,98560,3215,1
+5,23,317030044,rlm,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",[24882],error,,,,
+5,23,317030044,rlm-index,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",[24882],error,,,,
+5,24,317030045,stuff,User: 52330,[89921],0,98647,98560,1550,1
+5,24,317030045,rlm,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",[89921],error,,,,
+5,24,317030045,rlm-index,"Error: provider returned 400 Bad Request: {
+  ""error"": {
+    ""message"": ""Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'minimal', 'low', 'medium', and 'high'."",
+    ""type"": ""invalid_request_error"",
+    ""param"": ""reasoning_effort"",
+    ""code"": ""unsupported_value""
+  }
+}",[89921],error,,,,

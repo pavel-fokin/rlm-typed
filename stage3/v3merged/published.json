@@ -1,0 +1,9 @@
+{
+  "benchmark": "OOLONG-synth, 131072-token window",
+  "source": "Zhang et al., Recursive Language Models, arXiv:2512.24601, Table 1 (Section 3)",
+  "rows": [
+    {"system": "RLM(GPT-5), depth 1", "mean_score": 0.565, "cost_usd": "0.43 +/- 0.85"},
+    {"system": "GPT-5 base", "mean_score": 0.440, "cost_usd": "0.14 +/- 0.02"}
+  ],
+  "note": "arXiv v1 Table 1 reports GPT-5 (not GPT-5-mini) for OOLONG. Press/blog coverage cites an RLM(GPT-5-mini) ~0.47 vs GPT-5-mini ~0.13 result; if the paper has a GPT-5-mini OOLONG row, replace these rows with it. Our runs use gpt-5-mini, so treat this row as the nearest published reference, not an exact-model comparison."
+}

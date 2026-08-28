@@ -1,0 +1,78 @@
+run_id,question_idx,question_id,mode,answer,gold,score,prompt_tokens,completion_tokens,calls
+3,0,317030021,stuff,Label: Business,['Sci/Tech'],0,98651,589,1
+3,0,317030021,rlm,Label: Sci/Tech,['Sci/Tech'],1,228880,74344,19
+3,0,317030021,rlm-index,Label: Sci/Tech,['Sci/Tech'],1,115892,17193,10
+3,1,317030022,stuff,Label: Sci/Tech,['World'],0,98651,398,1
+3,1,317030022,rlm,Label: World,['World'],1,183387,125308,15
+3,1,317030022,rlm-index,Label: World,['World'],1,10031,6832,5
+3,2,317030023,stuff,Answer: World is more common than Business,['less common than'],0,98670,849,1
+3,2,317030023,rlm,Answer: World is less common than Business,['less common than'],1,153028,54677,26
+3,2,317030023,rlm-index,Answer: World is less common than Business,['less common than'],1,53893,7047,7
+3,3,317030024,stuff,Answer: World is less common than Sports,['less common than'],1,98670,721,1
+3,3,317030024,rlm,Answer: World is less common than Sports,['less common than'],1,118360,17234,15
+3,3,317030024,rlm-index,Answer: World is less common than Sports,['less common than'],1,45055,5661,7
+3,4,317030025,stuff,Answer: World is more common than Sci/Tech,['less common than'],0,98674,531,1
+3,4,317030025,rlm,Answer: World is less common than Sci/Tech,['less common than'],1,304163,72644,25
+3,4,317030025,rlm-index,Answer: World is less common than Sci/Tech,['less common than'],1,3604,3542,2
+3,5,317030026,stuff,Answer: Business is less common than Sports,['same frequency as'],0,98670,401,1
+3,5,317030026,rlm,Answer: Business is more common than Sports,['same frequency as'],0,121777,37203,15
+3,5,317030026,rlm-index,Answer: Business is more common than Sports,['same frequency as'],0,62429,10782,7
+3,6,317030027,stuff,Answer: Business is more common than Sci/Tech,['less common than'],0,98674,915,1
+3,6,317030027,rlm,Answer: Business is less common than Sci/Tech,['less common than'],1,123950,37831,12
+3,6,317030027,rlm-index,Answer: Business is less common than Sci/Tech,['less common than'],1,75319,10299,7
+3,7,317030028,stuff,Answer: Sports is less common than Sci/Tech,['less common than'],1,98674,467,1
+3,7,317030028,rlm,Answer: Sports is less common than Sci/Tech,['less common than'],1,152257,54617,29
+3,7,317030028,rlm-index,Answer: Sports is less common than Sci/Tech,['less common than'],1,62982,7320,6
+3,8,317030029,stuff,Answer: 18,[127],2.4081176992364555e-14,98636,16590,1
+3,8,317030029,rlm,Answer: 125,[127],0.5625,135667,26487,29
+3,8,317030029,rlm-index,Answer: 237,[127],1.8060882744273417e-14,1610,1712,2
+3,9,317030030,stuff,Answer: 3,[265],1.8452321321042854e-33,98636,1485,1
+3,9,317030030,rlm,Answer: 577,[265],1.0449949175455087e-39,106453,43755,11
+3,9,317030030,rlm-index,Answer: 372,[265],4.281098131975921e-14,1934,2672,2
+3,10,317030031,stuff,Answer: 150,[265],4.285932135603946e-15,98636,845,1
+3,10,317030031,rlm,Answer: 225,[265],1.0056585161637497e-05,117967,27445,15
+3,10,317030031,rlm-index,Answer: 265,[265],1,1702,2288,2
+3,11,317030032,stuff,Answer: 0,[721],8.301773981900932e-91,98638,910,1
+3,11,317030032,rlm,Answer: 579,[721],1.814259482318193e-18,257534,64929,44
+3,11,317030032,rlm-index,Answer: 1,[721],1.1069031975867909e-90,105776,4917,4
+3,12,317030033,stuff,User: 24882,[54572],0,98641,782,1
+3,12,317030033,rlm,User: 54572,[54572],1,232033,46824,28
+3,12,317030033,rlm-index,User: 54572,[54572],1,171809,47180,21
+3,13,317030034,stuff,User: 32933,[24882],0,98643,1422,1
+3,13,317030034,rlm,timeout,[24882],error,,,
+3,13,317030034,rlm-index,User: 54759,[24882],0,129321,106027,12
+3,14,317030035,stuff,Label: Sports,['Sci/Tech'],0,98672,1676,1
+3,14,317030035,rlm,Label: Sports,['Sci/Tech'],0,8006,3825,6
+3,14,317030035,rlm-index,Label: Sci/Tech,['Sci/Tech'],1,7323,1635,5
+3,15,317030036,stuff,Label: Sci/Tech,['Business'],0,98672,1422,1
+3,15,317030036,rlm,Label: Business,['Business'],1,4031,1417,4
+3,15,317030036,rlm-index,Label: Business,['Business'],1,16607,2570,7
+3,16,317030037,stuff,Answer: Sci/Tech is same frequency as Business,['more common than'],0,98697,2067,1
+3,16,317030037,rlm,Answer: Sci/Tech is same frequency as Business,['more common than'],0,4214,1432,4
+3,16,317030037,rlm-index,Answer: Sci/Tech is more common than Business,['more common than'],1,11513,2239,5
+3,17,317030038,stuff,Answer: Sci/Tech is less common than Sports,['more common than'],0,98697,1107,1
+3,17,317030038,rlm,Answer: Sci/Tech is more common than Sports,['more common than'],1,4124,1370,4
+3,17,317030038,rlm-index,Answer: Sci/Tech is more common than Sports,['more common than'],1,17479,4607,7
+3,18,317030039,stuff,Answer: Business is same frequency as Sports,['less common than'],0,98693,2065,1
+3,18,317030039,rlm,Answer: Business is less common than Sports,['less common than'],1,4108,1558,4
+3,18,317030039,rlm-index,Answer: Business is less common than Sports,['less common than'],1,10950,3125,6
+3,19,317030040,stuff,Answer: 0,[5],0.2373046875,98661,3085,1
+3,19,317030040,rlm,Answer: 6,[5],0.75,3968,1514,4
+3,19,317030040,rlm-index,Answer: 5,[5],1,4162,1324,4
+3,20,317030041,stuff,Answer: 1,[1],1,98659,2701,1
+3,20,317030041,rlm,Answer: 4,[1],0.421875,23744,2072,14
+3,20,317030041,rlm-index,Answer: 4,[1],0.421875,16055,3190,7
+3,21,317030042,stuff,Answer: 1,[4],0.421875,98659,1037,1
+3,21,317030042,rlm,Answer: 3,[4],0.75,3990,887,4
+3,21,317030042,rlm-index,Answer: 3,[4],0.75,4148,1016,4
+3,22,317030043,stuff,User: 24882,[62270],0,98645,1294,1
+3,22,317030043,rlm,User: 24882,[62270],0,121330,11411,17
+3,22,317030043,rlm-index,User: 62270,[62270],1,24967,10831,4
+3,23,317030044,stuff,User: 24882,[24882],1,98654,3854,1
+3,23,317030044,rlm,User: 24882,[24882],1,265612,18083,31
+3,23,317030044,rlm-index,User: 24882,[24882],1,22848,3500,4
+3,24,317030045,stuff,User: 34599,[89921],0,98647,1230,1
+3,24,317030045,rlm,"User: 89428
+
+Note: There is a 19-way tie — the 19 users 89428,61646,80799,49116,77185,91700,67232,73230,12716,96637,94733,89921,72015,97851,34599,94709,32933,69329,99469 each have 1 Sci/Tech instance.",[89921],0,112634,15572,18
+3,24,317030045,rlm-index,User: 89921,[89921],1,85397,27464,6

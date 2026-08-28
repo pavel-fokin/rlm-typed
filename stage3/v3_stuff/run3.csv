@@ -1,0 +1,33 @@
+run_id,question_idx,question_id,mode,answer,gold,score,prompt_tokens,cached_tokens,completion_tokens,calls
+3,0,317030021,stuff,Label: Sci/Tech,['Sci/Tech'],1,98651,3712,526,1
+3,1,317030022,stuff,Label: Sci/Tech,['World'],0,98651,7808,590,1
+3,2,317030023,stuff,Answer: World is more common than Business,['less common than'],0,98670,0,849,1
+3,3,317030024,stuff,Answer: World is more common than Sports,['less common than'],0,98670,0,529,1
+3,4,317030025,stuff,Answer: World is more common than Sci/Tech,['less common than'],0,98674,11776,723,1
+3,5,317030026,stuff,Answer: Business is less common than Sports,['same frequency as'],0,98670,0,465,1
+3,6,317030027,stuff,Answer: Business is more common than Sci/Tech,['less common than'],0,98674,98560,787,1
+3,7,317030028,stuff,Answer: Sports is more common than Sci/Tech,['less common than'],0,98674,98560,467,1
+3,8,317030029,stuff,Answer: 250,[127],4.290771597549055e-16,98636,98560,1229,1
+3,9,317030030,stuff,Answer: 344,[265],1.348465401510233e-10,98636,98560,845,1
+3,10,317030031,stuff,Answer: 126,[265],4.300466921050531e-18,98636,98560,9805,1
+3,11,317030032,stuff,Answer: 569,[721],1.021673280443258e-19,98638,98560,4877,1
+3,12,317030033,stuff,User: 12443,[54572],0,98641,98560,2574,1
+3,13,317030034,stuff,User: 24882,[24882],1,98643,98560,398,1
+3,14,317030035,stuff,Label: Sports,['Sci/Tech'],0,98672,98048,844,1
+3,15,317030036,stuff,"Error: provider returned 429 Too Many Requests: {
+    ""error"": {
+        ""message"": ""Rate limit reached for gpt-5-mini in organization org-6K61oBu07LCmQJuEkvYB664X on tokens per min (TPM): Limit 4000000, Used 4000000, Requested 100127. Please try again in 1.501s. Visit https://platform.openai.com/account/rate-limits to learn more."",
+        ""type"": ""tokens"",
+        ""param"": null,
+        ""code"": ""rate_limit_exceeded""
+    }
+}",['Business'],skipped,,,,
+3,16,317030037,stuff,Answer: Sci/Tech is less common than Business,['more common than'],0,98697,98048,1747,1
+3,17,317030038,stuff,Answer: Sci/Tech is less common than Sports,['more common than'],0,98697,98048,1235,1
+3,18,317030039,stuff,Answer: Business is less common than Sports,['less common than'],1,98693,98560,1617,1
+3,19,317030040,stuff,Answer: 0,[5],0.2373046875,98661,98560,1293,1
+3,20,317030041,stuff,Answer: 0,[1],0.75,98659,98560,1613,1
+3,21,317030042,stuff,Answer: 1,[4],0.421875,98659,98560,1229,1
+3,22,317030043,stuff,User: 32933,[62270],0,98645,98560,6030,1
+3,23,317030044,stuff,User: 24882,[24882],1,98654,0,2574,1
+3,24,317030045,stuff,User: 32933,[89921],0,98647,98560,3086,1

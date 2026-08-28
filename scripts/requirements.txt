@@ -1,0 +1,4 @@
+# Stage 2 (throwaway) Python deps. Install into a venv, e.g. with uv:
+#   uv venv .venv && uv pip install --python .venv -r scripts/requirements.txt
+datasets          # oolong_to_corpus.py: pulls huggingface_hub + pyarrow
+python-dateutil   # run.py: needed by oolong's official scorer (DATE branch)

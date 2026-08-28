@@ -1,0 +1,10 @@
+{
+  "cached_tokens": 4096,
+  "calls": 69,
+  "completion_tokens": 7040,
+  "model": "gpt-5-mini",
+  "prompt_fp": "e644b3dee2dd2b6a",
+  "prompt_tokens": 100335,
+  "prompt_version": "runb-1",
+  "reasoning": "minimal"
+}

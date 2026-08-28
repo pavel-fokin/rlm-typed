@@ -1,0 +1,28 @@
+run_id,question_idx,question_id,mode,answer,gold,score,prompt_tokens,completion_tokens,calls
+2,0,317030021,rlm-index,Label: Sci/Tech,['Sci/Tech'],1,115891,18862,10
+2,1,317030022,rlm-index,Label: World,['World'],1,115892,16813,10
+2,2,317030023,rlm-index,Answer: World is less common than Business,['less common than'],1,7710,2880,4
+2,3,317030024,rlm-index,Answer: World is less common than Sports,['less common than'],1,3440,3723,3
+2,4,317030025,rlm-index,Answer: World is less common than Sci/Tech,['less common than'],1,63521,7996,7
+2,5,317030026,rlm-index,Answer: Business is more common than Sports,['same frequency as'],0,56863,7591,7
+2,6,317030027,rlm-index,Answer: Business is less common than Sci/Tech,['less common than'],1,4628,6415,3
+2,7,317030028,rlm-index,Answer: Sports is less common than Sci/Tech,['less common than'],1,66022,9613,7
+2,8,317030029,rlm-index,Answer: 237,[127],1.8060882744273417e-14,1610,1776,2
+2,9,317030030,rlm-index,Answer: 372,[265],4.281098131975921e-14,1934,3504,2
+2,10,317030031,rlm-index,Answer: 265,[265],1,1702,2096,2
+2,11,317030032,rlm-index,Answer: 504,[721],7.732041137834507e-28,2234,2226,2
+2,12,317030033,rlm-index,User: 54572,[54572],1,200253,84428,29
+2,13,317030034,rlm-index,User: 24882,[24882],1,229142,87421,18
+2,14,317030035,rlm-index,"Counts by label among user 40261 entries: Sci/Tech 4, Sports 4, Business 2 — there is a tie between Sci/Tech and Sports. 
+
+Label: Sci/Tech",['Sci/Tech'],1,23132,5216,7
+2,15,317030036,rlm-index,Label: Business,['Business'],1,11896,2929,5
+2,16,317030037,rlm-index,Answer: Sci/Tech is more common than Business,['more common than'],1,7994,1759,5
+2,17,317030038,rlm-index,Answer: Sci/Tech is more common than Sports,['more common than'],1,11844,1721,6
+2,18,317030039,rlm-index,Answer: Business is less common than Sports,['less common than'],1,7423,1644,5
+2,19,317030040,rlm-index,Answer: 5,[5],1,4156,1322,4
+2,20,317030041,rlm-index,Answer: 4,[1],0.421875,33628,4192,16
+2,21,317030042,rlm-index,Answer: 3,[4],0.75,4110,718,4
+2,22,317030043,rlm-index,User: 62270,[62270],1,24165,11566,4
+2,23,317030044,rlm-index,User: 24882,[24882],1,49117,12849,10
+2,24,317030045,rlm-index,User: 54572,[89921],0,86364,32325,6

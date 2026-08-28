@@ -1,0 +1,98 @@
+run_id,question_idx,question_id,mode,answer,gold,score,prompt_tokens,cached_tokens,completion_tokens,calls
+5,0,317030021,stuff,Label: Sci/Tech,['Sci/Tech'],1,98651,0,526,1
+5,0,317030021,rlm,Label: Sci/Tech,['Sci/Tech'],1,187413,133888,64096,29
+5,0,317030021,rlm-index,Label: Sci/Tech,['Sci/Tech'],1,1328,0,241,2
+5,1,317030022,stuff,Label: Sci/Tech,['World'],0,98651,0,590,1
+5,1,317030022,rlm,Label: World,['World'],1,110657,97280,52305,9
+5,1,317030022,rlm-index,Label: World,['World'],1,1328,0,175,2
+5,2,317030023,stuff,Answer: World is same frequency as Business,['less common than'],0,98670,44160,913,1
+5,2,317030023,rlm,Answer: World is less common than Business,['less common than'],1,117598,72320,54373,11
+5,2,317030023,rlm-index,Answer: World is less common than Business,['less common than'],1,1983,0,199,3
+5,3,317030024,stuff,Answer: World is more common than Sports,['less common than'],0,98670,0,849,1
+5,3,317030024,rlm,Answer: World is less common than Sports,['less common than'],1,104649,67584,27259,9
+5,3,317030024,rlm-index,Answer: World is less common than Sports,['less common than'],1,1983,0,71,3
+5,4,317030025,stuff,Answer: World is more common than Sci/Tech,['less common than'],0,98674,32000,851,1
+5,4,317030025,rlm,Answer: World is less common than Sci/Tech,['less common than'],1,126806,91264,55608,15
+5,4,317030025,rlm-index,Answer: World is less common than Sci/Tech,['less common than'],1,1997,0,75,3
+5,5,317030026,stuff,Answer: Business is less common than Sports,['same frequency as'],0,98670,19968,465,1
+5,5,317030026,rlm,Answer: Business is more common than Sports,['same frequency as'],0,105329,82688,36455,9
+5,5,317030026,rlm-index,Answer: Business is more common than Sports,['same frequency as'],0,1328,0,212,2
+5,6,317030027,stuff,Answer: Business is more common than Sci/Tech,['less common than'],0,98674,98560,723,1
+5,6,317030027,rlm,Answer: Business is same frequency as Sci/Tech,['less common than'],0,102980,98560,4825,3
+5,6,317030027,rlm-index,Answer: Business is less common than Sci/Tech,['less common than'],1,1338,0,216,2
+5,7,317030028,stuff,Answer: Sports is less common than Sci/Tech,['less common than'],1,98674,98560,787,1
+5,7,317030028,rlm,Answer: Sports is less common than Sci/Tech,['less common than'],1,135161,35072,83627,19
+5,7,317030028,rlm-index,Answer: Sports is less common than Sci/Tech,['less common than'],1,1997,0,203,3
+5,8,317030029,stuff,Answer: 13,[127],5.71457618080526e-15,98636,98560,12814,1
+5,8,317030029,rlm,Answer: 181,[127],1.7918771160383575e-07,105494,89344,35298,16
+5,8,317030029,rlm-index,Answer: 242,[127],4.285932135603946e-15,1883,0,56,3
+5,9,317030030,stuff,Answer: 0,[265],7.784573057314954e-34,98636,98560,461,1
+5,9,317030030,rlm,Answer: 633,[265],1.0532826445084801e-46,128501,114432,38523,16
+5,9,317030030,rlm-index,Answer: 372,[265],4.281098131975921e-14,1883,0,56,3
+5,10,317030031,stuff,"Error: provider returned 429 Too Many Requests: {
+    ""error"": {
+        ""message"": ""Rate limit reached for gpt-5-mini in organization org-6K61oBu07LCmQJuEkvYB664X on tokens per min (TPM): Limit 4000000, Used 3947998, Requested 100084. Please try again in 721ms. Visit https://platform.openai.com/account/rate-limits to learn more."",
+        ""type"": ""tokens"",
+        ""param"": null,
+        ""code"": ""rate_limit_exceeded""
+    }
+}",[265],skipped,,,,
+5,10,317030031,rlm,Answer: 215,[265],5.663216564269376e-07,104743,84352,23752,9
+5,10,317030031,rlm-index,Answer: 266,[265],0.75,1883,0,56,3
+5,11,317030032,stuff,"Error: provider returned 429 Too Many Requests: {
+    ""error"": {
+        ""message"": ""Rate limit reached for gpt-5-mini in organization org-6K61oBu07LCmQJuEkvYB664X on tokens per min (TPM): Limit 4000000, Used 3992678, Requested 100084. Please try again in 1.391s. Visit https://platform.openai.com/account/rate-limits to learn more."",
+        ""type"": ""tokens"",
+        ""param"": null,
+        ""code"": ""rate_limit_exceeded""
+    }
+}",[721],skipped,,,,
+5,11,317030032,rlm,Answer: 658,[721],1.345425311087913e-08,106319,41728,52065,19
+5,11,317030032,rlm-index,Answer: 492,[721],2.4492285694670128e-29,1893,0,58,3
+5,12,317030033,stuff,"Error: provider returned 429 Too Many Requests: {
+    ""error"": {
+        ""message"": ""Rate limit reached for gpt-5-mini in organization org-6K61oBu07LCmQJuEkvYB664X on tokens per min (TPM): Limit 4000000, Used 3971394, Requested 100083. Please try again in 1.072s. Visit https://platform.openai.com/account/rate-limits to learn more."",
+        ""type"": ""tokens"",
+        ""param"": null,
+        ""code"": ""rate_limit_exceeded""
+    }
+}",[54572],skipped,,,,
+5,12,317030033,rlm,User: 54572,[54572],1,119402,99840,56473,10
+5,12,317030033,rlm-index,User: 24882,[54572],0,264897,218752,77216,15
+5,13,317030034,stuff,User: 24882,[24882],1,98643,98560,1166,1
+5,13,317030034,rlm,timeout,[24882],error,,,,
+5,13,317030034,rlm-index,User: 12443,[24882],0,609001,479360,108961,26
+5,14,317030035,stuff,Label: Sports,['Sci/Tech'],0,98672,98560,1484,1
+5,14,317030035,rlm,Sports: 5,['Sci/Tech'],0,4688,0,1247,5
+5,14,317030035,rlm-index,Label: Sci/Tech,['Sci/Tech'],1,21189,5888,2148,6
+5,15,317030036,stuff,Label: Sci/Tech,['Business'],0,98672,0,1870,1
+5,15,317030036,rlm,Label: Sci/Tech,['Business'],0,5625,1280,1320,5
+5,15,317030036,rlm-index,Label: Business,['Business'],1,4413,0,1349,4
+5,16,317030037,stuff,Answer: Sci/Tech is same frequency as Business,['more common than'],0,98697,98560,1491,1
+5,16,317030037,rlm,Answer: Sci/Tech is more common than Business,['more common than'],1,4157,0,1428,4
+5,16,317030037,rlm-index,Answer: Sci/Tech is more common than Business,['more common than'],1,4475,0,1606,4
+5,17,317030038,stuff,Answer: Sci/Tech is less common than Sports,['more common than'],0,98697,98560,1043,1
+5,17,317030038,rlm,Answer: Sci/Tech is less common than Sports,['more common than'],0,5823,1152,1296,5
+5,17,317030038,rlm-index,Answer: Sci/Tech is more common than Sports,['more common than'],1,4469,0,1284,4
+5,18,317030039,stuff,Answer: Business is same frequency as Sports,['less common than'],0,98693,98560,1681,1
+5,18,317030039,rlm,Answer: Business is less common than Sports,['less common than'],1,4177,1152,1117,4
+5,18,317030039,rlm-index,Answer: Business is less common than Sports,['less common than'],1,4488,1280,1297,4
+5,19,317030040,stuff,Answer: 0,[5],0.2373046875,98661,98560,1549,1
+5,19,317030040,rlm,Answer: 6,[5],0.75,4036,0,1476,4
+5,19,317030040,rlm-index,Answer: 5,[5],1,8007,2432,1444,5
+5,20,317030041,stuff,Answer: 1,[1],1,98659,98560,1293,1
+5,20,317030041,rlm,Answer: 4,[1],0.421875,20652,9728,1257,12
+5,20,317030041,rlm-index,Answer: 4,[1],0.421875,11469,2048,2490,6
+5,21,317030042,stuff,Answer: 1,[4],0.421875,98659,98560,1805,1
+5,21,317030042,rlm,Answer: 3,[4],0.75,3989,1152,728,4
+5,21,317030042,rlm-index,Answer: 3,[4],0.75,4296,0,835,4
+5,22,317030043,stuff,User: 13927,[62270],0,98645,98560,21326,1
+5,22,317030043,rlm,User: 50825,[62270],0,117859,95872,13204,15
+5,22,317030043,rlm-index,User: 62270,[62270],1,46363,21504,18432,6
+5,23,317030044,stuff,User: 24882,[24882],1,98654,98560,3215,1
+5,23,317030044,rlm,User: 24882,[24882],1,116819,91264,18611,15
+5,23,317030044,rlm-index,User: 24882,[24882],1,23213,0,3656,4
+5,24,317030045,stuff,User: 52330,[89921],0,98647,98560,1550,1
+5,24,317030045,rlm,"User: None
+No entries in the corpus have the label ""Sci/Tech"" (checked all 1,378 entries).",[89921],0,107737,83328,6631,10
+5,24,317030045,rlm-index,User: 89921,[89921],1,50040,0,14413,5
