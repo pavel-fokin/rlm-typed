@@ -1,5 +1,7 @@
+use std::fmt::Write;
+
 use anyhow::Result;
-use futures::stream::{self, StreamExt};
+use futures::stream::{self, StreamExt, TryStreamExt};
 
 use crate::provider::{Message, Provider, Usage};
 use crate::{Entry, Index};
@@ -18,45 +20,41 @@ pub async fn build_index(
     corpus: &[Entry],
     labels: &[String],
 ) -> Result<(Index, Usage)> {
-    let joined = labels.join(", ");
+    // cache-prefix: this system message is identical across every batch; only
+    // the numbered listing (sent last) varies. Build it once.
+    let system = INDEX_SYSTEM_TMPL.replace("{labels}", &labels.join(", "));
 
-    let results: Vec<Result<(Vec<(String, String)>, Usage)>> = stream::iter(corpus.chunks(BATCH))
+    stream::iter(corpus.chunks(BATCH))
         .map(|batch| {
-            let joined = joined.clone();
+            let system = system.clone();
             async move {
                 let mut listing = String::new();
                 for (i, e) in batch.iter().enumerate() {
-                    listing.push_str(&format!("{}. {}\n", i + 1, e.text));
+                    let _ = writeln!(listing, "{}. {}", i + 1, e.text);
                 }
-                // cache-prefix: the system message is identical across batches;
-                // only the numbered listing varies, and it comes last.
-                let messages = vec![
-                    Message::system(INDEX_SYSTEM_TMPL.replace("{labels}", &joined)),
-                    Message::user(listing),
-                ];
+                let messages = vec![Message::system(system), Message::user(listing)];
                 let mut usage = Usage::default();
                 let msg = provider.chat(&messages, None, &mut usage).await?;
-                let parsed = parse_batch_reply(&msg.content.unwrap_or_default(), batch.len(), labels);
-                let out = batch
+                let parsed =
+                    parse_batch_reply(&msg.content.unwrap_or_default(), batch.len(), labels);
+                let pairs: Vec<(String, String)> = batch
                     .iter()
                     .zip(parsed)
                     .map(|(e, l)| (e.id.clone(), l))
                     .collect();
-                Ok((out, usage))
+                Ok::<_, anyhow::Error>((pairs, usage))
             }
         })
         .buffer_unordered(CONCURRENCY)
-        .collect()
-        .await;
-
-    let mut index = Index::new();
-    let mut total = Usage::default();
-    for r in results {
-        let (pairs, usage) = r?;
-        total.add(usage);
-        index.extend(pairs);
-    }
-    Ok((index, total))
+        .try_fold(
+            (Index::new(), Usage::default()),
+            |(mut index, mut total), (pairs, usage)| async move {
+                total.add(usage);
+                index.extend(pairs);
+                Ok((index, total))
+            },
+        )
+        .await
 }
 
 /// Parse `<n>. <label>` lines into a `len`-long vector, `"unknown"` where missing.
@@ -64,10 +62,10 @@ fn parse_batch_reply(reply: &str, len: usize, labels: &[String]) -> Vec<String> 
     let mut out = vec!["unknown".to_string(); len];
     for line in reply.lines() {
         let line = line.trim();
-        let digits: String = line.chars().take_while(|c| c.is_ascii_digit()).collect();
-        if let Ok(n) = digits.parse::<usize>() {
+        let end = line.find(|c: char| !c.is_ascii_digit()).unwrap_or(line.len());
+        if let Ok(n) = line[..end].parse::<usize>() {
             if (1..=len).contains(&n) {
-                out[n - 1] = normalize_label(&line[digits.len()..], labels);
+                out[n - 1] = normalize_label(&line[end..], labels);
             }
         }
     }
@@ -77,7 +75,7 @@ fn parse_batch_reply(reply: &str, len: usize, labels: &[String]) -> Vec<String> 
 /// Normalise a model reply to an exact label, or `"unknown"`.
 pub fn normalize_label(reply: &str, labels: &[String]) -> String {
     let cleaned = reply.trim_matches(|c: char| {
-        c.is_whitespace() || matches!(c, '"' | '\'' | '`' | '.' | ',' | ':')
+        c.is_whitespace() || matches!(c, '"' | '\'' | '`' | '.' | ',' | ':' | '*' | '_' | '#')
     });
     for l in labels {
         if cleaned.eq_ignore_ascii_case(l) {
@@ -106,6 +104,7 @@ mod tests {
         assert_eq!(normalize_label("astronomy", &labels()), "astronomy");
         assert_eq!(normalize_label("  Astronomy\n", &labels()), "astronomy");
         assert_eq!(normalize_label("\"cooking\".", &labels()), "cooking");
+        assert_eq!(normalize_label("**astronomy**", &labels()), "astronomy");
     }
 
     #[test]
